@@ -1,0 +1,14 @@
+{
+  "name": "tish-partner-api-quickstart",
+  "version": "1.0.0",
+  "description": "TISH Partner API quickstart guide, mock server, and signed request demo (Node.js).",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "server": "node mock_server.js",
+    "client": "node client_demo.js",
+    "demo": "node run_demo.js"
+  }
+}
